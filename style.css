@@ -139,6 +139,10 @@ idhar humne strings li hain kiyunke hamare pass image hai */
     margin: 20px auto;
     text-align: center;
     position: relative;
+    margin-bottom: -50px !important;
+    padding-bottom: 0 !important;
+
+
 }
 
 .carousel-title {
